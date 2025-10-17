@@ -1,0 +1,181 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.task {
+    margin-bottom: 40px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 1px solid #000;
+    padding: 15px;
+    text-align: center;
+    width: 20%;
+}
+
+.row1 {
+    background-color: #448f8f;
+    color: #ffffff;
+}
+
+.row2 {
+    background-color: #f55444;
+    color: #000000;
+}
+
+.row1:hover {
+    background-color: #b77070;
+    color: #000000;
+}
+
+.row2:hover {
+    background-color: #0aaffb;
+    color: #ffffff;
+}
+
+
+.shapes-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.method-box {
+    width: 45%;
+    text-align: center;
+}
+
+.position-shapes,
+.transform-shapes {
+    position: relative;
+    height: 300px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.target-pos {
+    position: relative;
+    width: 200px;
+    height: 200px;
+}
+
+.outer-circle-pos {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    border-radius: 50%;
+    top: 0;
+    left: 0;
+}
+
+.middle-circle-pos {
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    background-color: white;
+    border-radius: 50%;
+    top: 35px;
+    left: 35px;
+}
+
+.inner-circle-pos {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background-color: black;
+    border-radius: 50%;
+    top: 70px;
+    left: 70px;
+}
+
+.vertical-line-pos {
+    position: absolute;
+    width: 2px;
+    height: 220px;
+    background-color: black;
+    top: -10px; 
+    left: 99px;
+}
+
+.horizontal-line-pos {
+    position: absolute;
+    width: 220px;
+    height: 2px;
+    background-color: black;
+    top: 99px;
+    left: -10px;
+}
+
+
+.target-trans {
+    position: relative;
+    width: 200px;
+    height: 200px;
+}
+
+.outer-circle-trans {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+}
+
+.middle-circle-trans {
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    background-color: white;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+}
+
+.inner-circle-trans {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background-color: black;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+}
+
+.vertical-line-trans {
+    position: absolute;
+    width: 2px;
+    height: 220px;
+    background-color: black;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+}
+
+.horizontal-line-trans {
+    position: absolute;
+    width: 220px;
+    height: 2px;
+    background-color: black;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+}
